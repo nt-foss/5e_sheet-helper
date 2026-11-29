@@ -5,9 +5,8 @@ import inquirer
 
 # all spaghetti code you see was written by hand, not ai
 
+
 # Source - https://stackoverflow.com/a/37567304
-# Posted by Khopa
-# Retrieved 2026-11-29, License - CC BY-SA 3.0
 race_prompt = [
   inquirer.List('race_choice',
                 message="Pick your race",
@@ -27,13 +26,6 @@ background_prompt = [
             ),
 ]
 
-print()
 inquirer.prompt(race_prompt)
-print()
 inquirer.prompt(class_prompt)
-print()
 inquirer.prompt(background_prompt)
-print()
-
-# then the program will call defs from the files in the 'sources' folder, to print out instructions for each choice.
-# might add functionality for printing out to a .txt file
