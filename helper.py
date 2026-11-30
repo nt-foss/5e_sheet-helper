@@ -1,5 +1,6 @@
-#from sources.Races import 
-#from sources.Classes import 
+#from sources.Races import
+from sources.Classes import Barbarian, Bard # Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Warlock, Wizard
+from sources.Classes import classfunction
 #from sources.Backgrounds import 
 import inquirer
 
@@ -26,6 +27,10 @@ background_prompt = [
             ),
 ]
 
-inquirer.prompt(race_prompt)
-inquirer.prompt(class_prompt)
-inquirer.prompt(background_prompt)
+
+
+# chosen_race = inquirer.prompt(race_prompt)
+chosen_class = inquirer.prompt(class_prompt)
+# chosen_background = inquirer.prompt(background_prompt)
+
+classfunction[chosen_class["class_choice"]]()
