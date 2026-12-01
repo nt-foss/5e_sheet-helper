@@ -1,1 +1,10 @@
-# Dragonborn Dwarf Elf Gnome HalfElf Halfling HalfOrc Human Tiefling
+# 
+
+def Dwarf():
+    print("DWARF DESC")
+
+
+
+racefunction = {
+    "Dwarf": Dwarf
+}
