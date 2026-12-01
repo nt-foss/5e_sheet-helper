@@ -9,6 +9,14 @@ def Bard():
 
 def Cleric():
     print("CLERIC DESC")
+    #domains:
+    # knowledge
+    # life
+    # light
+    # nature
+    # tempest
+    # trickery
+    # war
 
 def Druid():
     print("DRUID DESC")
@@ -30,9 +38,17 @@ def Rogue():
 
 def Sorcerer():
     print("SORCERER DESC")
+    #sorcerous origin
+    # draconic bloodline
+        # draconic ancestry
+    # wild magic
 
 def Warlock():
     print("WARLOCK DESC")
+    #otherworldy patron
+    # the archfey
+    # the fiend
+    # the great old one
 
 def Wizard():
     print("WIZARD DESC")
