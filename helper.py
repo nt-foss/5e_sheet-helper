@@ -1,8 +1,5 @@
-from sources.Races import Dwarf # my file manager fucked up the order of the playable races
 from sources.Races import racefunction
-from sources.Classes import Barbarian, Bard, Cleric, Druid, Fighter, Monk, Paladin, Ranger, Rogue, Sorcerer, Warlock, Wizard
 from sources.Classes import classfunction
-from sources.Backgrounds import Acolyte # Charlatan Criminal Entertainer FolkHero GuildArtisan Hermit Noble Outlander Sage Sailor Soldier Urchin
 from sources.Backgrounds import backgroundfunction
 import inquirer
 
