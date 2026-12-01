@@ -37,6 +37,7 @@ def Warlock():
 def Wizard():
     print("WIZARD DESC")
 
+
 # converting the string input from inquirer to their respective functions
 classfunction = {
   "Barbarian": Barbarian,
