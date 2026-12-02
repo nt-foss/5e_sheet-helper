@@ -2,7 +2,47 @@
 # standard array: 15, 14, 13, 12, 10, 8
 
 def Barbarian():
-    print("BARB DESC")
+    print("""
+    =======================================
+                BARBARIAN CLASS
+    =======================================
+
+    Recommended Standard Array:
+    15 Str, 13 Dex, 14 Con, 8 Int, 12 Wis, 10 Cha.
+        (See 'modifiers.png' in /resources to calculate your ability modifiers.)
+
+        Saving Throws:
+        Proficient in Strength / Constitution
+           (Your saving throw modifiers are the same as your ability modifier, unless you're proficient.)
+
+        Skills:
+        Choose two for proficiency: Animal Handling, Athletics, Intimidation, Nature, Perception, Survival.
+            (Your skill modifiers are the same as your ability modifier, unless you're proficient.)
+
+    Equipment:
+    "(a) a greataxe or (b) any martial melee weapon
+     (a) two handaxes or (b) any simple weapon
+     An expiorer's pack and four javelins"
+     - PHB
+
+        AC:
+        No armour at level 1, AC = 10 + Dex/Con (thanks to unarmoured defense)
+
+        Hit Points:
+            Hit Dice: ld12
+            Hit Points: 12 + Constitution modifier
+
+    Other Proficiencies:
+    Armor: Light armor, medium armor, shields
+    Weapons: Simple weapons, martial weapons
+    Tools: None
+
+    Other Class Features/Traits:
+        - Unarmoured Defense
+        - Rage
+    """)
+
+
 
 def Bard():
     print("BARD DESC")
