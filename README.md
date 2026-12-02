@@ -1,4 +1,6 @@
 # D&D 5e Sheet Helper
-This is a CLI program that gives you the info you need to quickly fill out (level 1) character sheets for D&D - based on user input of Race, Class and Background.
+This is a CLI program that lets you pick out a race/class/background, and provides you with the page numbers from the 2014 PHB corresponding to those choices.
 
- this program is built for the 5th edition of D&D, and is mainly based around the info and choices available in the 2014 PHB.
+This was originally meant to provide you with all the information needed from said sheets, but it deemed not worth the effort ¯\_( ͡° ͜ʖ ͡°)_/¯
+(see 'original-(main) branch for this version)
+

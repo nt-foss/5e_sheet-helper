@@ -34,9 +34,8 @@ chosen_background = inquirer.prompt(background_prompt)
 
 # --- these function calls explained incase nate forgets ---
 # function that converts inquirer dictionary value to associated function, the result from inquirer, the inquirer dictionary value.
-# calling class first for better print formatting
-classfunction[chosen_class["class_choice"]]()
 racefunction[chosen_race["race_choice"]]()
+classfunction[chosen_class["class_choice"]]()
 backgroundfunction[chosen_background["background_choice"]]()
 print()
 
