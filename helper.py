@@ -26,7 +26,7 @@ background_prompt = [
             ),
 ]
 
-
+# calling inquirer and assigning it variables
 print()
 chosen_race = inquirer.prompt(race_prompt)
 chosen_class = inquirer.prompt(class_prompt)
