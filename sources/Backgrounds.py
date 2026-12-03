@@ -1,43 +1,69 @@
 # Acolyte Charlatan Criminal Entertainer FolkHero GuildArtisan Hermit Noble Outlander Sage Sailor Soldier Urchin
 
 def Acolyte():
-    print("ACOLYTE DESC")
+    print("""
+
+    """)
 
 def Charlatan():
-    print("CHARL DESC")
+    print("""
+
+    """)
 
 def Criminal():
-    print("CRIM DESC")
+    print("""
+
+    """)
 
 def Entertainer():
-    print("ENTERT DESC")
+    print("""
+
+    """)
 
 def FolkHero():
-    print("FOLKHERO DESC")
+    print("""
+
+    """)
 
 def GuildArtisan():
-    print("GUILDART DESC")
+    print("""
+
+    """)
 
 def Hermit():
-    print("HERMIT DESC")
+    print("""
+
+    """)
 
 def Noble():
-    print("NOBLE DESC")
+    print("""
+
+    """)
 
 def Outlander():
-    print("OUTLAND DESC")
+    print("""
+
+    """)
 
 def Sage():
-    print("SAGE DESC")
+    print("""
+
+    """)
 
 def Sailor():
-    print("SAILOR DESC")
+    print("""
+
+    """)
 
 def Soldier():
-    print("SOLDIER DESC")
+    print("""
+
+    """)
 
 def Urchin():
-    print("URCHIN DESC")
+    print("""
+
+    """)
 
 
 backgroundfunction = {

@@ -1,26 +1,36 @@
 # Dwarf Elf Halfling Human Dragonborn Gnme HalfElf HalfOrc Tiefling
 
 def Dwarf():
-    print("DWARF DESC")
+    print("""
+
+    """)
     # hill dwarf
     # mountain dwarf
 
 def Elf():
-    print("ELF DESC")
+    print("""
+
+    """)
     # high elf
     # wood elf
     # dark elf (drow)
 
 def Halfling():
-    print("HALFLING DESC")
+    print("""
+
+    """)
     # lightfoot 
     # stout
 
 def Human():
-    print("HUMAN DESC")
+    print("""
+
+    """)
 
 def Dragonborn():
-    print("DRAGON DESC")
+    print("""
+
+    """)
     #draconic ancestry:
     # black
     # blue
@@ -34,18 +44,26 @@ def Dragonborn():
     # white
 
 def Gnome():
-    print("GNOME DESC")
+    print("""
+
+    """)
     # forest gnome
     # rock gnome
 
 def HalfElf():
-    print("HALFELF DESC")
+    print("""
+
+    """)
 
 def HalfOrc():
-    print("HALFORC DESC")
+    print("""
+
+    """)
 
 def Tiefling():
-    print("TIEFLING DESC")
+    print("""
+
+    """)
 
 
 racefunction = {

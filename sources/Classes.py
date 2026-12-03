@@ -3,52 +3,18 @@
 
 def Barbarian():
     print("""
-    =======================================
-                BARBARIAN CLASS
-    =======================================
 
-    Recommended Standard Array:
-    15 Str, 13 Dex, 14 Con, 8 Int, 12 Wis, 10 Cha.
-        (See 'modifiers.png' in /resources to calculate your ability modifiers.)
-
-        Saving Throws:
-        Proficient in Strength / Constitution
-           (Your saving throw modifiers are the same as your ability modifier, unless you're proficient.)
-
-        Skills:
-        Choose two for proficiency: Animal Handling, Athletics, Intimidation, Nature, Perception, Survival.
-            (Your skill modifiers are the same as your ability modifier, unless you're proficient.)
-
-    Equipment:
-    "(a) a greataxe or (b) any martial melee weapon
-     (a) two handaxes or (b) any simple weapon
-     An expiorer's pack and four javelins"
-     - PHB
-
-        AC:
-        No armour at level 1, AC = 10 + Dex/Con (thanks to unarmoured defense)
-
-        Hit Points:
-            Hit Dice: ld12
-            Hit Points: 12 + Constitution modifier
-
-    Other Proficiencies:
-    Armor: Light armor, medium armor, shields
-    Weapons: Simple weapons, martial weapons
-    Tools: None
-
-    Other Class Features/Traits:
-        - Unarmoured Defense
-        - Rage
     """)
 
-
-
 def Bard():
-    print("BARD DESC")
+    print("""
+
+    """)
 
 def Cleric():
-    print("CLERIC DESC")
+    print("""
+
+    """)
     #domains:
     # knowledge
     # life
@@ -59,39 +25,57 @@ def Cleric():
     # war
 
 def Druid():
-    print("DRUID DESC")
+    print("""
+
+    """)
 
 def Fighter():
-    print("FIGHTER DESC")
+    print("""
+
+    """)
 
 def Monk():
-    print("MONK DESC")
+    print("""
+
+    """)
 
 def Paladin():
-    print("PALADIN DESC")
+    print("""
+
+    """)
 
 def Ranger():
-    print("RANGER DESC")
+    print("""
+
+    """)
 
 def Rogue():
-    print("ROGUE DESC")
+    print("""
+
+    """)
 
 def Sorcerer():
-    print("SORCERER DESC")
+    print("""
+
+    """)
     #sorcerous origin
     # draconic bloodline
         # draconic ancestry
     # wild magic
 
 def Warlock():
-    print("WARLOCK DESC")
+    print("""
+
+    """)
     #otherworldy patron
     # the archfey
     # the fiend
     # the great old one
 
 def Wizard():
-    print("WIZARD DESC")
+    print("""
+
+    """)
 
 
 # converting the string input from inquirer to their respective functions
