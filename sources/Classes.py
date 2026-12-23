@@ -3,8 +3,23 @@
 
 def Barbarian():
     print("""
-
+    [Barbarian]
+        Standard Array:
+            Str: 15   Dex: 13   Con: 14   Int: 8   Wis: 12/10   Cha: 10/12
+        
+        Level 1 Features:
+            Proficiency Bonus +2
+            Rage (Class Action, 2)
+            Unarmoured Defense (AC = Con+Dex modifiers, when not wearing armour.)
+        
+        Class Features:
+        HP:
+            Hit Dice: 1d12
+            Hit Points: 12 + Con Modifier
+        
+        
     """)
+# pg47
 
 def Bard():
     print("""
