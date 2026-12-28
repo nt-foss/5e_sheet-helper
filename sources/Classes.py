@@ -3,64 +3,21 @@
 
 def Barbarian():
     print("""
-    ====================== Barbarian ======================
-
-    Proficiency Bonus: +2
-    Recommended Standard Array:
-    15-Str  13-Dex  14-Con  8-Int 12-Wis  10-Cha
-
-    CLASS FEATURES:
-    HIT POINTS
-        Hit Dice: ld12 per barbarian levei
-        Hit Points at 1st LeveI: 12 + your Constitution modifier
-        Hit Points at Higher LeveIs: ld12 (or 7) + your
-        Constitution modifier per barbarian leveI after 1st
-
-    PROFICIENCIES
-        Armor: Light armor, medium armor, shields
-        Weapons: Simple weapons, martial weapons
-        Tools: None
-        Saving Throws: Strength, Constitution
-        Skills: Choose two from Animal Handling, Athletics,
-        Intimidation, Nature, Perception, and Survival
-
-    EQUIPMENT
-        You start with the following equipment, in addition to
-        the equipment granted by your background:
-        (a) a greataxe or (b) any martial melee weapon
-        (a) two handaxes or (b) any simple weapon
-        An expiorer's pack and four javelins
-
-    UNARMORED DEFENSE
-        While you are not wearing any armor, your Armor Class
-        equals 10 + your Dexterity modifier + your Constitution
-        modifier. Vou can use a shield and still gain this benefit.
-    
-    RAGE (2 uses per long rest)
-        you can enter a rage as a bonus action.
-        if you aren't wearing heavy armour:   
+    [Barbarian]
+        Standard Array:
+            Str: 15   Dex: 13   Con: 14   Int: 8   Wis: 12/10   Cha: 10/12
         
-            - Vou have advantage on Strength checks and Strength
-            saving throws.
-
-            - When you make a melee weapon attack using
-            Strcngth, you gain a bonus to the damage roll that
-            increases as you gain leveis as a barbarian, as shown
-            in the Rage Damage column of the Barbarian table.
-
-            - You have resistance to bludgeoning, piercing, and
-            slashing damage.
-
-            - If you are able to cast spells, you ean't cast them or
-            concentrate on them while raging.
-
-            - Your rage lasts for 1 minute. It ends early if you are
-            knocked unconscious or if your turn ends and you
-            haven't attacked a hostile creature since your last turn
-            or taken damage since then. You can also end your rage
-            on your turn as a bonus action.
-
-    # PG.47
+        Level 1 Features:
+            Proficiency Bonus +2
+            Rage (Class Action, 2)
+            Unarmoured Defense (AC = Con+Dex modifiers, when not wearing armour.)
+        
+        Class Features:
+        HP:
+            Hit Dice: 1d12
+            Hit Points: 12 + Con Modifier
+        
+        
     """)
 # pg47
 
