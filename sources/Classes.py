@@ -1,6 +1,10 @@
 # Barbarian Bard Cleric Druid Fighter Monk Paladin Ranger Rogue Sorcerer Warlock Wizard
 # standard array: 15, 14, 13, 12, 10, 8
 
+# NOTE:
+# when i copy and paste segments from the PHB, it often has alot of spelling errors (since its a .PDF and its not true highlightable text)
+# i try to catch them but there might be some silly ones that slip through!
+
 def Barbarian():
     print("""
     ====================== Barbarian ======================
@@ -60,14 +64,72 @@ def Barbarian():
             or taken damage since then. You can also end your rage
             on your turn as a bonus action.
 
-    # PG.47
+    -PAGE.47
     """)
-# pg47
 
 def Bard():
     print("""
+    ====================== Bard ======================
 
+    Proficiency Bonus: +2
+    Recommended Standard Array:
+    8-Str  14-Dex  13-Con  10-Int 12-Wis  15-Cha
+
+    CLASS FEATURES:
+    HIT POINTS
+        Hit Dice: 1d8 per bard levei
+        Hit Points at 1st LeveI: 8 + your Constitution modifier
+        Hit Points at Higher LeveIs: 1d8 (or 5) + your
+        Constitution modifier per bard level after 1st
+
+    PROFICIENCIES
+        Armor: Light armor
+        Weapons: Simple weapons, hand crossbows,
+        longswords, rapiers, shortswords
+        Tools: Three musical instruments of your choice
+        Saving Throws: Dexterity, Charisma
+        Skills: Choose any three
+    
+    EQUIPMENT
+        You start with the following equipment, in addition to
+        the equipment granted by your background:
+        (a) a rapier, (b) a longsword, or (c) any simple weapon
+        (a) a diplomat's pack or (b) an entertainer's pack
+        (a) a lute or (b) any other musical instrument
+        Leather armour and a dagger
+
+    CANTRIPS/SPELLS
+        You know two cantrips of your choice from the bard
+        spell list.
+
+        You know four 1st-level spells of your choice from the
+        bard spell list.
+
+            Spell save DC ~ 8 + your proficiency bonus +
+            your Charisma modifier
+            
+            Spell attack modifier ~ your proficiency bonus +
+            your Charisma modifier
+
+    BARDIC INSPIRATION (d6)
+        use a bonus action on your turn to choose
+        one creature other than yourself within 60 feet ofyou
+        who can hear YOU. That creature gains one Bardic
+        Inspiration die, a d6.
+
+        Once within the next 10 minutes, the crealure can roll
+        the die and add the number rolled to one ability check,
+        attack roll, ar saving throw it makes. 
+    
+        A creature can have only one Bardic Inspiration die at a time.
+
+        You can use this feature a number of times equal
+        to your Charisma modifier (a minimum of once). You
+        regain any expended uses when you finish a long rest.
+        
+    -PAGE.52
     """)
+#TODO: link bard spellsheet page
 
 def Cleric():
     print("""
