@@ -8,4 +8,4 @@ Below is a Bash command chain to setup this repo on your own system.
 ```sh
 git clone https://github.com/nt-foss/5e_sheet-helper && cd 5e_sheet-helper && python3 -m venv .venv && source .venv/bin/activate && pip install inquirer
 ```
-Requires the 'python3' and 'python3-pip' packages. (you may also need 'python3-venv' if you're on a debian-based distro)
+Requires the `python3` and `python3-pip` packages. (you may also need `python3-venv` if you're on a debian-based distro)
