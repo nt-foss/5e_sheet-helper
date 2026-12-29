@@ -3,9 +3,9 @@ This is a CLI program that gives you the info you need to quickly fill out (leve
 
 this program is built for the 5th edition of D&D, and is mainly based around the info and choices available in the 2014 PHB.
 
-### Setup from source (Bash)
-The only required external library is Inquirer. Below is a command chain for setting up the Python3 venv and installing inquirer in the Bash shell.
+### Source Setup (Bash)
+Below is a Bash command chain to setup this repo on your own system.
 ```sh
-python3 -m venv .venv && source .venv/bin/activate && pip install inquirer
+git clone https://github.com/nt-foss/5e_sheet-helper && cd 5e_sheet-helper && python3 -m venv .venv && source .venv/bin/activate && pip install inquirer
 ```
-Don't forget to clone into the repo and navigate to its directory (lol?)
+Requires the 'python3' and 'python3-pip' packages. (you may also need 'python3-venv' if you're on a debian-based distro)
