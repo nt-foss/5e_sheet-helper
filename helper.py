@@ -32,7 +32,7 @@ chosen_race = inquirer.prompt(race_prompt)
 chosen_class = inquirer.prompt(class_prompt)
 chosen_background = inquirer.prompt(background_prompt)
 
-# --- these function calls explained incase nate forgets ---
+# --- these function calls explained incase i forget ---
 # function that converts inquirer dictionary value to associated function, the result from inquirer, the inquirer dictionary value.
 # calling class first for better print formatting
 classfunction[chosen_class["class_choice"]]()
