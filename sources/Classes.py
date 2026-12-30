@@ -106,6 +106,8 @@ def Bard():
             Spell attack modifier ~ your proficiency bonus +
             your Charisma modifier
 
+    Visit page 208 for the Bard spell-list :)
+
     BARDIC INSPIRATION (d6)
         use a bonus action on your turn to choose
         one creature other than yourself within 60 feet ofyou
@@ -124,7 +126,6 @@ def Bard():
         
     -PAGE.52
     """)
-#TODO: link bard spellsheet page
 
 def Cleric():
     print("""
