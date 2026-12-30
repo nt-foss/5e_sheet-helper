@@ -15,13 +15,11 @@ def Barbarian():
 
     CLASS FEATURES:
     HIT POINTS
-        Hit Dice: ld12 per barbarian levei
+        Hit Dice: ld12 per barbarian level
         Hit Points at 1st LeveI: 12 + your Constitution modifier
-        Hit Points at Higher LeveIs: ld12 (or 7) + your
-        Constitution modifier per barbarian leveI after 1st
 
     PROFICIENCIES
-        Armor: Light armor, medium armor, shields
+        Armour: Light armour, medium armour, shields
         Weapons: Simple weapons, martial weapons
         Tools: None
         Saving Throws: Strength, Constitution
@@ -35,22 +33,21 @@ def Barbarian():
         (a) two handaxes or (b) any simple weapon
         An expiorer's pack and four javelins
 
-    UNARMORED DEFENSE
-        While you are not wearing any armor, your Armor Class
-        equals 10 + your Dexterity modifier + your Constitution
-        modifier. Vou can use a shield and still gain this benefit.
+    UNARMOURED DEFENSE
+        While you are not wearing any armour, your Armour Class
+        equals 10 + your Dexterity modifier + your Constitution modifier.
+        You can use a shield and still gain this benefit.
     
     RAGE (2 uses per long rest)
         you can enter a rage as a bonus action.
         if you aren't wearing heavy armour:   
         
-            - Vou have advantage on Strength checks and Strength
+            - You have advantage on Strength checks and Strength
             saving throws.
 
             - When you make a melee weapon attack using
-            Strcngth, you gain a bonus to the damage roll that
-            increases as you gain leveis as a barbarian, as shown
-            in the Rage Damage column of the Barbarian table.
+            Strcngth, you gain a bonus to the damage roll depending
+            on your level (+2 damage at level 1).
 
             - You have resistance to bludgeoning, piercing, and
             slashing damage.
@@ -79,11 +76,9 @@ def Bard():
     HIT POINTS
         Hit Dice: 1d8 per bard levei
         Hit Points at 1st LeveI: 8 + your Constitution modifier
-        Hit Points at Higher LeveIs: 1d8 (or 5) + your
-        Constitution modifier per bard level after 1st
 
     PROFICIENCIES
-        Armor: Light armor
+        Armour: Light armour
         Weapons: Simple weapons, hand crossbows,
         longswords, rapiers, shortswords
         Tools: Three musical instruments of your choice
