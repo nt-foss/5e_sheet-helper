@@ -1,3 +1,5 @@
+import inquirer
+
 # Barbarian Bard Cleric Druid Fighter Monk Paladin Ranger Rogue Sorcerer Warlock Wizard
 # standard array: 15, 14, 13, 12, 10, 8
 
@@ -128,17 +130,17 @@ def Bard():
     """)
 
 def Cleric():
-    print("""
+    # cleric requires a subclass at lvl.1
+    subclass_prompt = [
+        inquirer.List('subclass',
+                      message="Pick your subclass",
+                      choices=['Knowledge', 'Life', 'Light', 'Nature', 'Tempest', 'Trickery', 'War'],
+                      ),
+    ]
+    subclass_choice = inquirer.prompt(subclass_prompt)
 
-    """)
-    #domains:
-    # knowledge
-    # life
-    # light
-    # nature
-    # tempest
-    # trickery
-    # war
+
+
 
 def Druid():
     print("""
